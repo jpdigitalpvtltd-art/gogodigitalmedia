@@ -38,13 +38,13 @@ export default function CTASection() {
                 variant="outline"
                 className="glass border-[#D32F2F]/30 text-white px-10 py-6 text-lg rounded-lg hover:border-[#D32F2F] transition-all duration-200"
               >
-                View Pricing Plans
+                View Plans
               </Button>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 max-w-3xl mx-auto">
               <div>
-                <div className="text-mono text-3xl font-bold text-white mb-2">No Setup Fee</div>
+                <div className="text-mono text-3xl font-bold text-white mb-2">No Setup Hassle</div>
                 <div className="text-sm text-[#A0A0A0]">Start distributing immediately</div>
               </div>
               <div>

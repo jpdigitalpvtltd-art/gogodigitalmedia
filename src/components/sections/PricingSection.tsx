@@ -5,8 +5,7 @@ export default function PricingSection() {
   const plans = [
     {
       name: 'Starter',
-      price: '19',
-      period: 'per year',
+      tagline: 'Free Forever',
       description: 'Perfect for new artists getting started',
       features: [
         'Distribute to 150+ platforms',
@@ -20,8 +19,7 @@ export default function PricingSection() {
     },
     {
       name: 'Professional',
-      price: '49',
-      period: 'per year',
+      tagline: 'Most Features',
       description: 'For serious artists ready to scale',
       features: [
         'Everything in Starter',
@@ -37,8 +35,7 @@ export default function PricingSection() {
     },
     {
       name: 'Label',
-      price: '199',
-      period: 'per year',
+      tagline: 'Full Power',
       description: 'For labels and serious professionals',
       features: [
         'Everything in Professional',
@@ -59,12 +56,12 @@ export default function PricingSection() {
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         {/* Section Header */}
         <div className="text-center mb-20">
-          <span className="text-label text-[#D32F2F] text-sm mb-4 block">Transparent Pricing</span>
+          <span className="text-label text-[#D32F2F] text-sm mb-4 block">Our Plans</span>
           <h2 className="text-display text-5xl md:text-6xl text-white mb-6">
             Choose Your <span className="text-[#D32F2F]">Perfect Plan</span>
           </h2>
           <p className="text-xl text-[#A0A0A0] max-w-3xl mx-auto">
-            No hidden fees. No surprises. Just straightforward pricing that grows with you.
+            No hidden fees. No surprises. Plans that grow with you.
           </p>
         </div>
 
@@ -90,11 +87,8 @@ export default function PricingSection() {
 
               <div className="text-center mb-8">
                 <h3 className="text-2xl font-bold text-white mb-2">{plan.name}</h3>
-                <p className="text-[#A0A0A0] text-sm mb-6">{plan.description}</p>
-                <div className="flex items-baseline justify-center mb-2">
-                  <span className="text-5xl font-bold text-white">${plan.price}</span>
-                  <span className="text-[#A0A0A0] ml-2">/{plan.period}</span>
-                </div>
+                <p className="text-[#A0A0A0] text-sm mb-4">{plan.description}</p>
+                <div className="text-3xl font-bold text-[#D32F2F]">{plan.tagline}</div>
               </div>
 
               <ul className="space-y-4 mb-8">
@@ -127,7 +121,7 @@ export default function PricingSection() {
           <p className="text-sm text-[#A0A0A0]">
             Need a custom plan for your organization?{' '}
             <a href="#" className="text-[#D32F2F] hover:underline">
-              Contact us for enterprise pricing
+              Contact us
             </a>
           </p>
         </div>

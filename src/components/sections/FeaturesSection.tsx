@@ -1,4 +1,4 @@
-import { Music, Shield, TrendingUp, DollarSign, Lock, Megaphone } from 'lucide-react';
+import { Music, Shield, TrendingUp, BarChart3, Lock, Megaphone } from 'lucide-react';
 
 export default function FeaturesSection() {
   const features = [
@@ -21,10 +21,10 @@ export default function FeaturesSection() {
         'Keep 100% of your rights with sophisticated copyright protection and transparent licensing agreements.',
     },
     {
-      icon: DollarSign,
+      icon: BarChart3,
       title: 'Royalty Tracking & Analytics',
       description:
-        'Real-time earnings dashboard with detailed analytics showing exactly where your revenue comes from.',
+        'Real-time earnings dashboard with detailed analytics showing exactly where your audience comes from.',
     },
     {
       icon: Lock,

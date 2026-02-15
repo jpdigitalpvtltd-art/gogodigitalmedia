@@ -90,10 +90,10 @@ module.exports = {
   			'accordion-up': 'accordion-up 0.2s ease-out'
   		},
   		fontFamily: {
-  			syne: ['Syne', 'sans-serif'],
-  			manrope: ['Manrope', 'sans-serif'],
-  			space: ['Space Grotesk', 'sans-serif'],
-  			mono: ['JetBrains Mono', 'monospace']
+  			syne: ['Poppins', 'sans-serif'],
+  			manrope: ['Inter', 'sans-serif'],
+  			space: ['Inter', 'sans-serif'],
+  			mono: ['Space Mono', 'monospace']
   		}
   	}
   },

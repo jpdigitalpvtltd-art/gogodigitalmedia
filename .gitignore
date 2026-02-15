@@ -1,1 +1,8 @@
-repo done 
+# Tempo
+**/tempobook/**
+
+# Dependencies
+node_modules
+
+# Vite
+dist
